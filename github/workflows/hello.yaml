@@ -7,7 +7,7 @@ on:
     branches:
       - main
   # 수동 trigger
-  Workflow_dispatch:
+  workflow_dispatch:
 permissions:
   contents: read
 
