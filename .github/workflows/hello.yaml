@@ -46,3 +46,11 @@ jobs:
     steps:
       - name: Print summary
         run: echo "All checks passed!"
+# 특정한 것이 성공했을 때
+  report:
+    # needs: [job 이름]
+    needs: check
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Print summary
+        run: echo "All checks passed!"
