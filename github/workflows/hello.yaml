@@ -1,8 +1,8 @@
 name: Hello Workflow
 
 # trigger
+# push를 해야만 사용이 가능
 on:
-  # push를 해야만 사용이 가능
   push:
     branches:
       - main
