@@ -24,7 +24,7 @@ jobs:
         uses: actions/checkout@v7.0.1
       # actions - checkout 액션을 사용해서 -> 저장소 안에 있는 파일을 불러오는 것
       - name: List files
-      # run - 명령어 구동을 할 수 있는
+      # run - 명령어 구동
         run : |
           echo "Hello from GitHub Actions!"
           ls -la
